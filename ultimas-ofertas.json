@@ -1,13 +1,5 @@
 [
   {
-    "titulo": "Body Splash My Sweet Delight Barbour\u0027s 200ml BZL",
-    "marketplace": "Shopee",
-    "precoOriginal": 50.27,
-    "precoComDesconto": 33.18,
-    "imagemUrl": "https://cf.shopee.com.br/file/br-11134201-820ls-mtz93wvqpczk05",
-    "link": "https://s.shopee.com.br/2gCtdbwdjm"
-  },
-  {
     "titulo": "Rel\u00F3gio Smartwatch Bettdow FB041 GPS Alexa 5M/IP68 \u00C0 Prova D\u0027\u00C1gua",
     "marketplace": "Mercado Livre",
     "precoOriginal": 599,
@@ -62,5 +54,13 @@
     "precoComDesconto": 180.5,
     "imagemUrl": "https://http2.mlstatic.com/D_631327-MLA115895643410_092026-O.jpg",
     "link": "https://www.mercadolivre.com.br/relogio-smartwatch-fb041-gps-alexa-5mip68-preto-1-1/p/MLB79071610"
+  },
+  {
+    "titulo": "Rel\u00F3gio Smartwatch Fb041 Gps Alexa 5m/ip68 Preto 1 1#",
+    "marketplace": "Mercado Livre",
+    "precoOriginal": 699,
+    "precoComDesconto": 180.5,
+    "imagemUrl": "https://http2.mlstatic.com/D_631327-MLA115895643410_092026-O.jpg",
+    "link": "https://meli.la/22ecyQK"
   }
 ]
