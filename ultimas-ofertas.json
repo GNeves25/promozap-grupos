@@ -1,21 +1,5 @@
 [
   {
-    "titulo": "Kit 5 Calcinha Pala Dupla Premium Segura Barriga Confort\u00E1vel Refor\u00E7ada Lingerie",
-    "marketplace": "Shopee",
-    "precoOriginal": 89.98,
-    "precoComDesconto": 35.99,
-    "imagemUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m79sgyxz11sa6d",
-    "link": "https://s.shopee.com.br/9zyLUQ3Wxn"
-  },
-  {
-    "titulo": "Body Splash My Sweet Delight Barbour\u0027s 200ml BZL",
-    "marketplace": "Shopee",
-    "precoOriginal": 50.27,
-    "precoComDesconto": 33.18,
-    "imagemUrl": "https://cf.shopee.com.br/file/br-11134201-820ls-mtz93wvqpczk05",
-    "link": "https://s.shopee.com.br/2gCtdbwdjm"
-  },
-  {
     "titulo": "Body Splash My Sweet Delight Barbour\u0027s 200ml BZL",
     "marketplace": "Shopee",
     "precoOriginal": 50.27,
@@ -62,5 +46,21 @@
     "precoComDesconto": 56.48,
     "imagemUrl": "https://http2.mlstatic.com/D_827531-MLA111356284440_052026-O.jpg",
     "link": "https://www.mercadolivre.com.br/compressor-de-ar-digital-pneu-calibrador-portatil-para-carro-moto-bike-sem-fio-mini-bomba-de-ar-eletrico-tela-digital-led-pneus/p/MLB67138829"
+  },
+  {
+    "titulo": "Rel\u00F3gio Smartwatch Fb041 Gps Alexa 5m/ip68 Preto 1 1#",
+    "marketplace": "Mercado Livre",
+    "precoOriginal": 699,
+    "precoComDesconto": 180.5,
+    "imagemUrl": "https://http2.mlstatic.com/D_631327-MLA115895643410_092026-O.jpg",
+    "link": "https://meli.la/22ecyQK"
+  },
+  {
+    "titulo": "Rel\u00F3gio Smartwatch Fb041 Gps Alexa 5m/ip68 Preto 1 1#",
+    "marketplace": "Mercado Livre",
+    "precoOriginal": 699,
+    "precoComDesconto": 180.5,
+    "imagemUrl": "https://http2.mlstatic.com/D_631327-MLA115895643410_092026-O.jpg",
+    "link": "https://www.mercadolivre.com.br/relogio-smartwatch-fb041-gps-alexa-5mip68-preto-1-1/p/MLB79071610"
   }
 ]
