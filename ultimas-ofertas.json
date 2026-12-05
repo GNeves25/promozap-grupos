@@ -1,13 +1,5 @@
 [
   {
-    "titulo": "Kit 2 Short Feminino Alfaiataria Social com dois Cinto Cintura Alta PROMO\u00C7\u00C3O",
-    "marketplace": "Shopee",
-    "precoOriginal": 159.6,
-    "precoComDesconto": 39.9,
-    "imagemUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfeu2yv3lz4759",
-    "link": "https://s.shopee.com.br/5LAx5pDYXQ"
-  },
-  {
     "titulo": "KIT 3 Blusas Feminina Manga Longa Cacharrel Confort\u00E1vel B\u00E1sico Gola Alta",
     "marketplace": "Shopee",
     "precoOriginal": 148.53,
@@ -62,5 +54,13 @@
     "precoComDesconto": 121.64,
     "imagemUrl": "https://http2.mlstatic.com/D_831425-MLA99902953237_112025-O.jpg",
     "link": "https://meli.la/1t18L3g"
+  },
+  {
+    "titulo": "Rel\u00F3gio Smartwatch Bettdow Fb050 Gps Tela Amoled 1.43 Cinza",
+    "marketplace": "Mercado Livre",
+    "precoOriginal": 599,
+    "precoComDesconto": 269.1,
+    "imagemUrl": "https://http2.mlstatic.com/D_732420-MLA111132950305_052026-O.jpg",
+    "link": "https://meli.la/2RJHubr"
   }
 ]
