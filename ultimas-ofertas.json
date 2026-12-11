@@ -1,37 +1,5 @@
 [
   {
-    "titulo": "Kit 2 Casinhas de Natal com Luz LED e Vela Inclusa 10 cm e 7 cm Enfeite de Mesa Aparador Vila Natalina",
-    "marketplace": "Shopee",
-    "precoOriginal": 63.89,
-    "precoComDesconto": 35.14,
-    "imagemUrl": "https://cf.shopee.com.br/file/br-11134201-820lp-mueavqsjhwxtb1",
-    "link": "https://s.shopee.com.br/qlLYKtkFS"
-  },
-  {
-    "titulo": "Kit 2 Casinhas de Natal com Luz LED e Vela Inclusa 10 cm e 7 cm Enfeite de Mesa Aparador Vila Natalina",
-    "marketplace": "Shopee",
-    "precoOriginal": 63.89,
-    "precoComDesconto": 35.14,
-    "imagemUrl": "https://cf.shopee.com.br/file/br-11134201-820lp-mueavqsjhwxtb1",
-    "link": "https://s.shopee.com.br/qlLYKtkFS"
-  },
-  {
-    "titulo": "Kit 2 Casinhas de Natal com Luz LED e Vela Inclusa 10 cm e 7 cm Enfeite de Mesa Aparador Vila Natalina",
-    "marketplace": "Shopee",
-    "precoOriginal": 63.89,
-    "precoComDesconto": 35.14,
-    "imagemUrl": "https://cf.shopee.com.br/file/br-11134201-820lp-mueavqsjhwxtb1",
-    "link": "https://s.shopee.com.br/qlLYKtkFS"
-  },
-  {
-    "titulo": "Kit 2 Casinhas de Natal com Luz LED e Vela Inclusa 10 cm e 7 cm Enfeite de Mesa Aparador Vila Natalina",
-    "marketplace": "Shopee",
-    "precoOriginal": 63.89,
-    "precoComDesconto": 35.14,
-    "imagemUrl": "https://cf.shopee.com.br/file/br-11134201-820lp-mueavqsjhwxtb1",
-    "link": "https://s.shopee.com.br/qlLYKtkFS"
-  },
-  {
     "titulo": "Fone de Ouvido Bluetooth 5.4 Tws Sem Fio com Microfone HD Anti Ruido A Prova D\u0027\u00E1gua Compat\u00EDvel iPhone Samsung Xiaomi Motorola Redmi Android iOs Para Esporte Academia Trabalho Game",
     "marketplace": "Mercado Livre",
     "precoOriginal": 78.99,
@@ -62,5 +30,37 @@
     "precoComDesconto": 22.54,
     "imagemUrl": "https://http2.mlstatic.com/D_747456-MLA119937632608_112026-O.jpg",
     "link": "https://www.mercadolivre.com.br/nivea-sabonete-facial-em-gel-equilibrio-nutritivo-150g-limpa-profundamente-sem-ressecar-para-uma-pele-saudavel-e-revigorada/p/MLB17875784"
+  },
+  {
+    "titulo": "NIVEA Sabonete Facial em Gel Equil\u00EDbrio Nutritivo 150g - Limpa profundamente sem ressecar, para uma pele saud\u00E1vel e revigorada.",
+    "marketplace": "Mercado Livre",
+    "precoOriginal": 35.49,
+    "precoComDesconto": 22.54,
+    "imagemUrl": "https://http2.mlstatic.com/D_747456-MLA119937632608_112026-O.jpg",
+    "link": "https://www.mercadolivre.com.br/nivea-sabonete-facial-em-gel-equilibrio-nutritivo-150g-limpa-profundamente-sem-ressecar-para-uma-pele-saudavel-e-revigorada/p/MLB17875784"
+  },
+  {
+    "titulo": "NIVEA Sabonete Facial em Gel Equil\u00EDbrio Nutritivo 150g - Limpa profundamente sem ressecar, para uma pele saud\u00E1vel e revigorada.",
+    "marketplace": "Mercado Livre",
+    "precoOriginal": 35.49,
+    "precoComDesconto": 22.54,
+    "imagemUrl": "https://http2.mlstatic.com/D_747456-MLA119937632608_112026-O.jpg",
+    "link": "https://meli.la/2eeEEfQ"
+  },
+  {
+    "titulo": "Notebook Positivo Vision C15M Minitela Celeron, 8GB 128GB eMMC, Tela 15.6\u0022 HD Antirreflexo, Windows 11, Tecla Link, Cinza 1",
+    "marketplace": "Mercado Livre",
+    "precoOriginal": 2855,
+    "precoComDesconto": 1799,
+    "imagemUrl": "https://http2.mlstatic.com/D_769255-MLA99631513405_112025-O.jpg",
+    "link": "https://meli.la/2jiQv4D"
+  },
+  {
+    "titulo": "Notebook Positivo Vision C15M Minitela Celeron, 8GB 128GB eMMC, Tela 15.6\u0022 HD Antirreflexo, Windows 11, Tecla Link, Cinza 1",
+    "marketplace": "Mercado Livre",
+    "precoOriginal": 2855,
+    "precoComDesconto": 1799,
+    "imagemUrl": "https://http2.mlstatic.com/D_769255-MLA99631513405_112025-O.jpg",
+    "link": "https://www.mercadolivre.com.br/notebook-positivo-vision-c15m-minitela-celeron-8gb-128gb-emmc-tela-156-hd-antirreflexo-windows-11-tecla-link-cinza-1/p/MLB37039056"
   }
 ]
